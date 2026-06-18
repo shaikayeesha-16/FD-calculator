@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FD calculator</title>
+    <script src="script.js"></script>
+    <style>
+        .calculator{
+            width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #088851e7;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(161, 10, 10, 0.1);
+        }
+        .input-section{
+            margin-bottom: 20px;
+        }
+        .input-section label{
+            display: block;
+            margin-bottom: 5px;
+        }
+        .input-section input[type="range"]{
+            width: 100%;
+        }
+        button{
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+        
+        }
+        .output-section p{
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+    <h1>FD Calculator</h1>
+    <div class="input-section">
+        <label for="investment">Total</label>
+        <input type="range" id="investment" min="1000" max="1000000" step="1000" value="1000" >
+        <span id="investment-value">1000</span>
+    </div>
+    <div class="input-section">
+        <label for="interest-rate"> Rate of Intrest</label>
+        <input type="range" id="interest-rate" min="1" max="18" step="0.1" value="6.5">
+        <span id="interest-rate-value">6.5%</span>
+    </div>
+    <div class="input-section">
+        <label for="time-period">Time Period</label>
+        <input type="range" id="time-period" min="1" max="65" step="1" value="1">
+        <span id="time-period-value">5</span>
+    </div>
+    <button onclick="calculator()">Invest Now</button>
+    <div class="output-section">
+        <p>Invested Amount: <span id="invested-amount">-------</span></p>
+        <p>Estimated returns: <span id="estimated-returns">------</span></p>
+        <p>Total Amount: <span id="total-value">------</span></p>
+    </div>
+    </body>
+</html>
